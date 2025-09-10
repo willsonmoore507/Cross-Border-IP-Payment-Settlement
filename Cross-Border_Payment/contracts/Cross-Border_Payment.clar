@@ -273,7 +273,6 @@
         (ok true)
     )
 )
-
 ;; Auto-release after dispute timeout
 (define-public (auto-release-payment (payment-id uint))
     (let
