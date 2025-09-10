@@ -307,7 +307,6 @@
         (ok true)
     )
 )
-
 ;; Batch operations
 (define-public (batch-release-payments (payment-ids (list 10 uint)))
     (let
