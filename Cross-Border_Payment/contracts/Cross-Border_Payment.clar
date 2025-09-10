@@ -363,7 +363,6 @@
         (ok true)
     )
 )
-
 ;; Initialize contract
 (begin
     (map-set arbitrators CONTRACT-OWNER true)
