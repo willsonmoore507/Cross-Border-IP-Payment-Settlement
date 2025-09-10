@@ -80,7 +80,6 @@
         (ok true)
     )
 )
-
 ;; Core payment functions
 (define-public (create-payment 
     (licensor principal)
